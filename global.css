@@ -1,0 +1,33 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+@import "./src/theme/tokens.css";
+
+:root {
+  font-family: "Poppins-Regular";
+  background-color: #ffffff;
+}
+
+/* Reusable design-system building blocks. */
+@utility ds-screen {
+  flex: 1;
+  background-color: var(--color-background);
+}
+
+@utility ds-card {
+  background-color: var(--color-background);
+  border-width: 1px;
+  border-color: var(--color-border);
+  border-radius: 16px;
+}
+
+@utility ds-section-label {
+  font-family: var(--font-poppins-semibold);
+  font-size: 13px;
+  line-height: 20.8px;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}

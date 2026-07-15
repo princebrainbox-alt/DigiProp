@@ -1,15 +1,17 @@
 import { Stack, useRouter } from "expo-router";
 import {
-    Image,
-    Pressable,
-    ScrollView,
-    Text,
-    useWindowDimensions,
-    View,
+  Image,
+  Pressable,
+  ScrollView,
+  Text,
+  useWindowDimensions,
+  View,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 import { images } from "@/constants/images";
+
+// This is the onboarding screen that users see when they first open the app. It provides a brief introduction to the app and a button to get started.
 
 export default function Onboarding() {
   const router = useRouter();
